@@ -3,13 +3,24 @@
 
 if SHIELD_VELVET_RIGHT
 
-config ZMK_KEYBOARD_NAME
-    default "Velvet"
+#config ZMK_KEYBOARD_NAME
+#    default "Velvet"
 
-config ZMK_SPLIT_ROLE_CENTRAL
-    default y
+#config ZMK_SPLIT_ROLE_CENTRAL
+#    default y
 
 endif
+
+if SHIELD_VELVET_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "Velvet"
+    
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+    
+endif
+
 
 if SHIELD_VELVET_LEFT || SHIELD_VELVET_RIGHT
 
